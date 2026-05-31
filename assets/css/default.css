@@ -1,0 +1,93 @@
+.hfe-before-footer-wrap {
+	display: none !important;
+}
+
+body.translatepress-en_US,
+body.translatepress-en_US h1,
+body.translatepress-en_US h2,
+body.translatepress-en_US h3,
+body.translatepress-en_US h4,
+body.translatepress-en_US h5,
+body.translatepress-en_US h6,
+body.translatepress-en_US p,
+body.translatepress-en_US a,
+body.translatepress-en_US span
+{
+	font-family: Inter !important;
+}
+
+body.translatepress-en_US .hero-section {
+	padding-left: 0 !important;
+	padding-right: 20% !important;
+	margin-left: 0 !important;
+}
+
+body.translatepress-en_US .foot-text-contact .elementor-widget-container {
+	padding: 0 !important;
+}
+
+body.translatepress-en_US .services-section-en {
+	padding-left: 0 !important;
+	padding-right: 60px !important;
+}
+
+.trp-language-switcher {
+	padding: 0 !important;
+}
+
+.site-footer #media_image-1 img {
+	max-height: 125px !important;
+	object-fit: contain !important;
+}
+
+.how-we-work-box {
+	height: 100% !important;
+}
+
+.our-services-description p {
+	text-align: start !important;
+}
+
+/* زر واتساب ثابت — أسفل اليمين */
+.alsalamh-wa-float {
+	position: fixed;
+	right: max(16px, env(safe-area-inset-right, 0px));
+	bottom: max(16px, env(safe-area-inset-bottom, 0px));
+	z-index: 999999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: #25d366;
+	color: #fff;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+	text-decoration: none !important;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.alsalamh-wa-float:hover,
+.alsalamh-wa-float:focus-visible {
+	transform: scale(1.06);
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+	color: #fff;
+	outline: none;
+}
+
+.alsalamh-wa-float__icon {
+	display: block;
+	flex-shrink: 0;
+}
+
+.alsalamh-wa-float__sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
